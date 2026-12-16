@@ -1,0 +1,3600 @@
+{
+  "title": "Spinelli / Spinedi family archive",
+  "root": "alessandro",
+  "sources": {
+    "A": "Ascendance de Francesco Spinelli par Erica.jpg",
+    "B": "Descendance de Donato Spinelli, grand pere de Francesco par Erica.jpg"
+  },
+  "people": [
+    {
+      "id": "alessandro",
+      "name": "Alessandro Spinedi",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Question mark on original parent link to Domenico; not established.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "domenico1600",
+      "name": "Domenico Spinedi",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "alessandro"
+      ],
+      "notes": "",
+      "review": "Parent link to Alessandro is explicitly uncertain.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "paolo_fontana",
+      "name": "Paolo Fontana",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "caterina",
+      "name": "Caterina Fontana",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "paolo_fontana"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "paolo1643",
+      "name": "Paolo",
+      "birth": "1643-06-20",
+      "death": "",
+      "parents": [
+        "domenico1600",
+        "caterina"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "elisabetta",
+      "name": "Maria Elisabetta",
+      "birth": "1647-12-08",
+      "death": "",
+      "parents": [
+        "domenico1600",
+        "caterina"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "donato1651",
+      "name": "Donato Spinedi",
+      "birth": "1651-07-19",
+      "death": "",
+      "parents": [
+        "domenico1600",
+        "caterina"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "carlo1653",
+      "name": "Carlo Antonio",
+      "birth": "1653-11-16",
+      "death": "",
+      "parents": [
+        "domenico1600",
+        "caterina"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giorgio_sua",
+      "name": "Giorgio Suà",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname reading uncertain.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "barbara",
+      "name": "Barbara Suà",
+      "birth": "1659-08-27",
+      "death": "",
+      "parents": [
+        "giorgio_sua"
+      ],
+      "notes": "",
+      "review": "Surname reading uncertain.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "anna1682",
+      "name": "Anna Maria Teresa",
+      "birth": "1682-10-08",
+      "death": "",
+      "parents": [
+        "donato1651",
+        "barbara"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giorgio1685",
+      "name": "Giorgio Spinelli",
+      "birth": "1685-11-30",
+      "death": "",
+      "parents": [
+        "donato1651",
+        "barbara"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "domenico1690",
+      "name": "Domenico Antonio",
+      "birth": "1690-09-21",
+      "death": "",
+      "parents": [
+        "donato1651",
+        "barbara"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giovanni_fontana",
+      "name": "Giovanni Pietro Fontana",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giovanna1677",
+      "name": "Giovanna Fontana",
+      "birth": "1677-09-18",
+      "death": "",
+      "parents": [
+        "giovanni_fontana"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "twin1",
+      "name": "Unnamed twin daughter 1",
+      "birth": "1712-09-19",
+      "death": "1712",
+      "parents": [
+        "giorgio1685",
+        "giovanna1677"
+      ],
+      "notes": "“Subito morirono” (died shortly after birth). Two unnamed twins shown as two records.",
+      "review": "Exact death date unknown.",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "twin2",
+      "name": "Unnamed twin daughter 2",
+      "birth": "1712-09-19",
+      "death": "1712",
+      "parents": [
+        "giorgio1685",
+        "giovanna1677"
+      ],
+      "notes": "“Subito morirono” (died shortly after birth). Two unnamed twins shown as two records.",
+      "review": "Exact death date unknown.",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "donato1713",
+      "name": "Donato Pietro Spinelli",
+      "birth": "1713-12-20",
+      "death": "",
+      "parents": [
+        "giorgio1685",
+        "giovanna1677"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "innocenzo1720",
+      "name": "Innocenzo Francesco",
+      "birth": "1720-01-20",
+      "death": "",
+      "parents": [
+        "giorgio1685",
+        "giovanna1677"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "franco_chiesa",
+      "name": "Franco Chiesa",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "maria_chiesa",
+      "name": "Maria Francesca Chiesa",
+      "birth": "1713-11-16",
+      "death": "",
+      "parents": [
+        "franco_chiesa"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "innocenzo1736",
+      "name": "Innocenzo Sebastiano",
+      "birth": "1736-01-21",
+      "death": "",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "lucrezia",
+      "name": "Lucrezia Liberata",
+      "birth": "1739-01-19",
+      "death": "",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "domenico1741",
+      "name": "Domenico Maria Spinelli",
+      "birth": "1741-11-17",
+      "death": "1816-01-18",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "",
+      "review": "Birth month differs or is ambiguous: A appears 17/12/1741; B appears 17/9bre/1741 (November in old Italian notation). The displayed date is provisional; verify against the original register.",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giuseppe1745",
+      "name": "Giuseppe Antonio Francesco",
+      "birth": "1745-08-11",
+      "death": "",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "Red annotations mention Donato Domenico, Domenico, Isidore, Isabelle and Charles-Antoine; remaining links not encoded pending verification.",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "maria1749",
+      "name": "Maria Anna",
+      "birth": "1749-02-13",
+      "death": "",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giorgio1752",
+      "name": "Giorgio Felice",
+      "birth": "1752-10-25",
+      "death": "",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "",
+      "review": "Month may be October (old notation); verify.",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "maria1757",
+      "name": "Maria Barbara",
+      "birth": "1757-02-13",
+      "death": "",
+      "parents": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "francesco_fontana",
+      "name": "Francesco Fontana",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "liberata",
+      "name": "Liberata Domenica Fontana",
+      "birth": "1754",
+      "death": "1818-05-21",
+      "parents": [
+        "francesco_fontana"
+      ],
+      "notes": "",
+      "review": "Birth month ambiguous; only year retained pending verification.",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "caterina1777",
+      "name": "Maria Caterina",
+      "birth": "1777-11-27",
+      "death": "",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "Red note: known descendants in Marseille; names include Chiesa, Grenier, Roncoroni (Novazzano/Chiasso), and other surnames requiring transcription.",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "francesca1780",
+      "name": "Maria Francesca",
+      "birth": "1780-07-19",
+      "death": "",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giuseppa1783",
+      "name": "Maria Giuseppa",
+      "birth": "1783-08-20",
+      "death": "1856-02-28",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "orsola1786",
+      "name": "Maria Orsola",
+      "birth": "1786-08-08",
+      "death": "",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "domenica1790",
+      "name": "Maria Domenica",
+      "birth": "1790-01-03",
+      "death": "1822-01-26",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "francesco1792",
+      "name": "Francesco Spinelli",
+      "birth": "1792-11-02",
+      "death": "1877-06-05",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "Blue note: went to Marseille at age 8 (colporteur); returned to Ticino in 1834.",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [
+        {
+          "type": "Residence / migration",
+          "date": "",
+          "place": "Marseille",
+          "note": "Went at age 8; not a birthplace."
+        },
+        {
+          "type": "Return",
+          "date": "1834",
+          "place": "Ticino",
+          "note": "Region, not a birthplace."
+        }
+      ],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "carlo1796",
+      "name": "Carlo Domenico",
+      "birth": "1796-05-28",
+      "death": "1816-10-04",
+      "parents": [
+        "domenico1741",
+        "liberata"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "carlo_fontana",
+      "name": "Carlo Fontana",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "arcangela1803",
+      "name": "Arcangela Donegana",
+      "birth": "1803-09-20",
+      "death": "1883-01-24",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giovanna1750",
+      "name": "Giovanna Fontana",
+      "birth": "1750-03-07",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Day and surname uncertain.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "donato1770",
+      "name": "Donato Domenico",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "giuseppe1745",
+        "giovanna1750"
+      ],
+      "notes": "Red notes: father had seven children; Donato was an optician in Le Havre; 11 children with Maria Genazzi.",
+      "review": "Birth year conflicts: A appears 1776, B 1778; do not resolve yet.",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "photo": "",
+      "events": [
+        {
+          "type": "Occupation / residence",
+          "date": "",
+          "place": "Le Havre",
+          "note": "Optician, as mentioned in red annotation; not a birthplace."
+        }
+      ],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": "Optician (red family annotation)"
+    },
+    {
+      "id": "genazzi",
+      "name": "Maria Genazzi",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname reading tentative.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "pierre1824",
+      "name": "Pierre Isidore",
+      "birth": "1824",
+      "death": "",
+      "parents": [
+        "donato1770",
+        "genazzi"
+      ],
+      "notes": "",
+      "review": "Red note; full date and other descendants require verification.",
+      "sources": [
+        "A"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "maria1836",
+      "name": "Maria",
+      "birth": "1836-03-03",
+      "death": "",
+      "parents": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "erminia",
+      "name": "Erminia",
+      "birth": "1839-01-22",
+      "death": "",
+      "parents": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "virginia",
+      "name": "Virginia",
+      "birth": "1843-06-24",
+      "death": "",
+      "parents": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "mario1841",
+      "name": "Giovanni Domenico Mario",
+      "birth": "1841-03-28",
+      "death": "1856-07-15",
+      "parents": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "erennio",
+      "name": "Erennio Spinelli",
+      "birth": "1846-11-16",
+      "death": "1931-04-20",
+      "parents": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "notes": "Additional names in parentheses: Camillo Valerio Erennio Alfonso.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giuseppe1849",
+      "name": "Giuseppe Camillo Antonio",
+      "birth": "1849-03-19",
+      "death": "",
+      "parents": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "notes": "",
+      "review": "Question mark on scan; further fate unclear.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ambrogio",
+      "name": "Ambrogio Catenazzi",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "Morbio Inferiore mentioned; event unspecified.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [
+        {
+          "type": "Place mentioned",
+          "date": "",
+          "place": "Morbio Inferiore",
+          "note": "Event unspecified on scan."
+        }
+      ],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "monti",
+      "name": "Paolo Monti",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "Balerna mentioned; event unspecified.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [
+        {
+          "type": "Place mentioned",
+          "date": "",
+          "place": "Balerna",
+          "note": "Event unspecified on scan."
+        }
+      ],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "cattaneo",
+      "name": "Luigi Cattaneo",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "Faido mentioned; event unspecified.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [
+        {
+          "type": "Place mentioned",
+          "date": "",
+          "place": "Faido",
+          "note": "Event unspecified on scan."
+        }
+      ],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "elena",
+      "name": "Elena Catenazzi",
+      "birth": "1860-11-24",
+      "death": "1885-01-30",
+      "parents": [],
+      "notes": "Parents written Battista C. and Luduvina Pizzagalli (reading tentative).",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "olga_s",
+      "name": "Olga Szakonyi",
+      "birth": "1866-04-06",
+      "death": "1901-08-05",
+      "parents": [],
+      "notes": "Father: Gustavo.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "pio",
+      "name": "Pio",
+      "birth": "1881-09-27",
+      "death": "1961-04-27",
+      "parents": [
+        "erennio",
+        "elena"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ester1883",
+      "name": "Ester",
+      "birth": "1883-01-03",
+      "death": "1899-01-30",
+      "parents": [
+        "erennio",
+        "elena"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "arc1884",
+      "name": "Arcangela",
+      "birth": "1884-04-11",
+      "death": "1884-07-26",
+      "parents": [
+        "erennio",
+        "elena"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "francesco1894",
+      "name": "Francesco",
+      "birth": "1894-03-13",
+      "death": "1956-05-09",
+      "parents": [
+        "erennio",
+        "olga_s"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "marioleone",
+      "name": "Mario-Leone",
+      "birth": "1896-07-18",
+      "death": "1973-08-23",
+      "parents": [
+        "erennio",
+        "olga_s"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "paolo1898",
+      "name": "Paolo",
+      "birth": "1898-05-23",
+      "death": "1984-11-15",
+      "parents": [
+        "erennio",
+        "olga_s"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ester1899",
+      "name": "Ester",
+      "birth": "1899-09-23",
+      "death": "1987-11-01",
+      "parents": [
+        "erennio",
+        "olga_s"
+      ],
+      "notes": "",
+      "review": "Death day appears 1 or 11 November; verify.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "arc1901",
+      "name": "Arcangela",
+      "birth": "1901-07-23",
+      "death": "1901-09-21",
+      "parents": [
+        "erennio",
+        "olga_s"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "gassmann",
+      "name": "Maria Gassmann",
+      "birth": "1881-08-09",
+      "death": "1962-10-17",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "erenio1911",
+      "name": "Erenio",
+      "birth": "1911-11-20",
+      "death": "1971-04-11",
+      "parents": [
+        "pio",
+        "gassmann"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "emilio",
+      "name": "Emilio",
+      "birth": "1912-10-24",
+      "death": "",
+      "parents": [
+        "pio",
+        "gassmann"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "maria1917",
+      "name": "Maria (Zizie)",
+      "birth": "1917-05-29",
+      "death": "2012-01-17",
+      "parents": [
+        "pio",
+        "gassmann"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ambuhl",
+      "name": "William Ambuhl",
+      "birth": "1913",
+      "death": "1997-02-09",
+      "parents": [],
+      "notes": "",
+      "review": "Birth year and death date tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "alexandre",
+      "name": "Alexandre",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "maria1917",
+        "ambuhl"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "renaud",
+      "name": "Francoise Renaud",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Relationship inferred from layout; verify.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "natacha",
+      "name": "Natacha",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "alexandre",
+        "renaud"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "alexandra",
+      "name": "Alexandra",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "alexandre",
+        "renaud"
+      ],
+      "notes": "",
+      "review": "Parent and partner links inferred from crowded handwriting.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "briffaz",
+      "name": "David Briffaz",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "nicolas_a",
+      "name": "Nicolas",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "alexandra",
+        "briffaz"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "jeaned",
+      "name": "Jean-Edouard",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "alexandra",
+        "briffaz"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "irina",
+      "name": "Irina Balestreri",
+      "birth": "1904-09-11",
+      "death": "1992-01-29",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "olga1925",
+      "name": "Olga",
+      "birth": "1925-02-28",
+      "death": "2016-04-26",
+      "parents": [
+        "marioleone",
+        "irina"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "jean1931",
+      "name": "Jean",
+      "birth": "1931-11-07",
+      "death": "2021-06-10",
+      "parents": [
+        "marioleone",
+        "irina"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "hirsch",
+      "name": "Jean Hirsch",
+      "birth": "1922-04-05",
+      "death": "2005-02-28",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "annie",
+      "name": "Annie",
+      "birth": "1951",
+      "death": "",
+      "parents": [
+        "olga1925",
+        "hirsch"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "claudine",
+      "name": "Claudine",
+      "birth": "1953",
+      "death": "",
+      "parents": [
+        "olga1925",
+        "hirsch"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "michele",
+      "name": "Michele",
+      "birth": "1955",
+      "death": "",
+      "parents": [
+        "olga1925",
+        "hirsch"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "jacqueline",
+      "name": "Jacqueline Dumaut",
+      "birth": "1930-10-20",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "myriam",
+      "name": "Myriam",
+      "birth": "1955-06-26",
+      "death": "",
+      "parents": [
+        "jean1931",
+        "jacqueline"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "erika",
+      "name": "Erika",
+      "birth": "1959-06-30",
+      "death": "",
+      "parents": [
+        "jean1931",
+        "jacqueline"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "olivier",
+      "name": "Olivier",
+      "birth": "1963-07-12",
+      "death": "",
+      "parents": [
+        "jean1931",
+        "jacqueline"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "patti",
+      "name": "Paolo Patti",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "Cross on scan: deceased, date unknown.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ivan",
+      "name": "Ivan",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "annie",
+        "patti"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "marco",
+      "name": "Marco",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "annie",
+        "patti"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "bayle",
+      "name": "Patrick Bayle",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "nicolas_b",
+      "name": "Nicolas",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "claudine",
+        "bayle"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "alexia",
+      "name": "Alexia",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "claudine",
+        "bayle"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "lhuillier",
+      "name": "Philippe Lhuillier",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "aurelien",
+      "name": "Aurelien",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "michele",
+        "lhuillier"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "marion",
+      "name": "Marion",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "michele",
+        "lhuillier"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "michele",
+        "lhuillier"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "roederer",
+      "name": "Jean-Louis Roederer",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "lucie",
+      "name": "Lucie",
+      "birth": "1984-11-30",
+      "death": "",
+      "parents": [
+        "myriam",
+        "roederer"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "helene",
+      "name": "Helene",
+      "birth": "1987-02-09",
+      "death": "",
+      "parents": [
+        "myriam",
+        "roederer"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "pierre",
+      "name": "Pierre",
+      "birth": "1989-11-16",
+      "death": "",
+      "parents": [
+        "myriam",
+        "roederer"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "vine",
+      "name": "Fabio Vine",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "elise",
+      "name": "Elise",
+      "birth": "1987-12-04",
+      "death": "",
+      "parents": [
+        "erika",
+        "vine"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "florian",
+      "name": "Florian",
+      "birth": "1990-11-19",
+      "death": "",
+      "parents": [
+        "erika",
+        "vine"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "remi",
+      "name": "Remi",
+      "birth": "1992-10-01",
+      "death": "",
+      "parents": [
+        "erika",
+        "vine"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ugo",
+      "name": "Ugo",
+      "birth": "1997-10-20",
+      "death": "",
+      "parents": [
+        "erika",
+        "vine"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "roussille",
+      "name": "Arnaud Roussille",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "margo",
+      "name": "Margo",
+      "birth": "2019-02-18",
+      "death": "",
+      "parents": [
+        "lucie",
+        "roussille"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "maia",
+      "name": "Maia",
+      "birth": "2022-11-05",
+      "death": "",
+      "parents": [
+        "lucie",
+        "roussille"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "rousselot",
+      "name": "Remy Rousselot",
+      "birth": "1987-08-05",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "diane",
+      "name": "Diane",
+      "birth": "2019-10-11",
+      "death": "",
+      "parents": [
+        "elise",
+        "rousselot"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "anael",
+      "name": "Anael",
+      "birth": "2024-05-25",
+      "death": "",
+      "parents": [
+        "elise",
+        "rousselot"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "anita",
+      "name": "Anita Corti",
+      "birth": "1908-01-08",
+      "death": "2010-03-24",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "birth": "1934-03-24",
+      "death": "",
+      "parents": [
+        "paolo1898",
+        "anita"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "erennia",
+      "name": "Erennia",
+      "birth": "1935-11-21",
+      "death": "",
+      "parents": [
+        "paolo1898",
+        "anita"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "regli",
+      "name": "Franco Regli",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "mariac",
+      "name": "Maria Cristina",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "angela",
+        "regli"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "luca",
+      "name": "Luca",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "angela",
+        "regli"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "donati",
+      "name": "Filippo Donati",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "cosimo",
+      "name": "Cosimo",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "mariac",
+        "donati"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "lorenza",
+      "name": "Lorenza",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "mariac",
+        "donati"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "perrenoud",
+      "name": "Veronique Perrenoud",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Surname tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "camilla",
+      "name": "Camilla",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "luca",
+        "perrenoud"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "matteo",
+      "name": "Matteo",
+      "birth": "1991-06-12",
+      "death": "",
+      "parents": [
+        "luca",
+        "perrenoud"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "coralie",
+      "name": "Coralie",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "luca",
+        "perrenoud"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "pfister",
+      "name": "Peter Pfister",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ricardo",
+      "name": "Ricardo",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "erennia",
+        "pfister"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "francesca",
+      "name": "Francesca",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "erennia",
+        "pfister"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "nicola",
+      "name": "Nicola",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "erennia",
+        "pfister"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "caterina_mod",
+      "name": "Caterina",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "erennia",
+        "pfister"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "claudio",
+      "name": "Claudio",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "erennia",
+        "pfister"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "exh",
+      "name": "Cristina Exhenry",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Partner name reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "zaccaria",
+      "name": "Zaccaria",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "ricardo",
+        "exh"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "enea",
+      "name": "Enea",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "ricardo",
+        "exh"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "gans",
+      "name": "Noah Gans",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Partner name reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "raffaele",
+      "name": "Raffaele",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "francesca",
+        "gans"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "elena_mod",
+      "name": "Elena",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "francesca",
+        "gans"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "alves",
+      "name": "Belen Alves",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Partner name reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "nicola",
+        "alves"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ines",
+      "name": "Ines",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "nicola",
+        "alves"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "olivia",
+      "name": "Olivia",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "nicola",
+        "alves"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "meier",
+      "name": "Martin Meier",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Partner name reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "livio",
+      "name": "Livio",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "caterina_mod",
+        "meier"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "romano",
+      "name": "Romano",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "caterina_mod",
+        "meier"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "hongler",
+      "name": "Lara Hongler",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Partner name reading tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "alessandra_mod",
+      "name": "Alessandra",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "claudio",
+        "hongler"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "tamara",
+      "name": "Tamara",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "claudio",
+        "hongler"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "ornella",
+      "name": "Ornella",
+      "birth": "",
+      "death": "",
+      "parents": [
+        "claudio",
+        "hongler"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "hofer",
+      "name": "Alberto Hofer",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "albert",
+      "name": "Albert (Titi)",
+      "birth": "1926",
+      "death": "",
+      "parents": [
+        "ester1899",
+        "hofer"
+      ],
+      "notes": "Cross on scan: deceased, date unknown.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "cecilia",
+      "name": "Cecilia (Cicia)",
+      "birth": "1929-07-13",
+      "death": "",
+      "parents": [
+        "ester1899",
+        "hofer"
+      ],
+      "notes": "Cross on scan: deceased, date unknown.",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "giorgio1934",
+      "name": "Giorgio",
+      "birth": "1934-09-12",
+      "death": "2026-11-21",
+      "parents": [
+        "ester1899",
+        "hofer"
+      ],
+      "notes": "",
+      "review": "Blue death date appears 21/11/2026; verify.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "tania",
+      "name": "Tania Nicolaeva",
+      "birth": "1939-01-06",
+      "death": "",
+      "parents": [],
+      "notes": "Cross on scan: deceased, date unknown.",
+      "review": "Surname tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "macha",
+      "name": "Macha",
+      "birth": "1970-02-18",
+      "death": "",
+      "parents": [
+        "giorgio1934",
+        "tania"
+      ],
+      "notes": "",
+      "review": "",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "yvan",
+      "name": "Yvan (Wagna?)",
+      "birth": "1972-09-14",
+      "death": "",
+      "parents": [
+        "giorgio1934",
+        "tania"
+      ],
+      "notes": "",
+      "review": "Name and relationship note on far right unclear.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "patricia",
+      "name": "Patricia",
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "notes": "",
+      "review": "Name and relationship tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "loui",
+      "name": "Loui",
+      "birth": "2006-06-18",
+      "death": "",
+      "parents": [
+        "yvan",
+        "patricia"
+      ],
+      "notes": "",
+      "review": "Name, date and parent link tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    },
+    {
+      "id": "vadim",
+      "name": "Vadim",
+      "birth": "2009-11-09",
+      "death": "",
+      "parents": [
+        "yvan",
+        "patricia"
+      ],
+      "notes": "",
+      "review": "Date and parent link tentative.",
+      "sources": [
+        "B"
+      ],
+      "photo": "",
+      "events": [],
+      "birth_place": "",
+      "death_place": "",
+      "occupation": ""
+    }
+  ],
+  "unions": [
+    {
+      "partners": [
+        "domenico1600",
+        "caterina"
+      ],
+      "date": "1639-09-22",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "partners": [
+        "donato1651",
+        "barbara"
+      ],
+      "date": "1681-02-16",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "partners": [
+        "giorgio1685",
+        "giovanna1677"
+      ],
+      "date": "1712-02-08",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "partners": [
+        "donato1713",
+        "maria_chiesa"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "Marriage inscription appears 6/02/17…; year incomplete.",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "partners": [
+        "domenico1741",
+        "liberata"
+      ],
+      "date": "1777-02-04",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "caterina1777",
+        "carlo_fontana"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "francesco1792",
+        "arcangela1803"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "giuseppe1745",
+        "giovanna1750"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "partners": [
+        "donato1770",
+        "genazzi"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "partners": [
+        "maria1836",
+        "ambrogio"
+      ],
+      "date": "1856-09-09",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "erminia",
+        "monti"
+      ],
+      "date": "1860",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "virginia",
+        "cattaneo"
+      ],
+      "date": "1871-08-12",
+      "status": "married",
+      "place": "",
+      "review": "Marriage date reading tentative.",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "erennio",
+        "elena"
+      ],
+      "date": "1880-11-18",
+      "status": "married",
+      "place": "",
+      "review": "Wedding date reading tentative.",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "erennio",
+        "olga_s"
+      ],
+      "date": "1893-02-18",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "pio",
+        "gassmann"
+      ],
+      "date": "1910-12-06",
+      "status": "married",
+      "place": "Geneva",
+      "review": "Date and place association tentative (Geneve written over family line).",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "maria1917",
+        "ambuhl"
+      ],
+      "date": "1945-11-21",
+      "status": "married",
+      "place": "",
+      "review": "“sp” date appears 21/11/1945; verify.",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "alexandre",
+        "renaud"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "alexandra",
+        "briffaz"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "marioleone",
+        "irina"
+      ],
+      "date": "1924-05-06",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "olga1925",
+        "hirsch"
+      ],
+      "date": "1951-02-06",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "jean1931",
+        "jacqueline"
+      ],
+      "date": "1954-09-04",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "annie",
+        "patti"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "claudine",
+        "bayle"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "michele",
+        "lhuillier"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "myriam",
+        "roederer"
+      ],
+      "date": "1977",
+      "status": "separated",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "erika",
+        "vine"
+      ],
+      "date": "1985-01-06",
+      "status": "separated",
+      "place": "",
+      "review": "Marriage date reading tentative.",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "lucie",
+        "roussille"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "elise",
+        "rousselot"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "paolo1898",
+        "anita"
+      ],
+      "date": "1932-08-27",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "angela",
+        "regli"
+      ],
+      "date": "1957-12-28",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "mariac",
+        "donati"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "luca",
+        "perrenoud"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "erennia",
+        "pfister"
+      ],
+      "date": "1960-05-14",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "ricardo",
+        "exh"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "francesca",
+        "gans"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "nicola",
+        "alves"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "caterina_mod",
+        "meier"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "claudio",
+        "hongler"
+      ],
+      "date": "",
+      "status": "partner / unspecified",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "ester1899",
+        "hofer"
+      ],
+      "date": "1926-04-26",
+      "status": "married",
+      "place": "",
+      "review": "",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "giorgio1934",
+        "tania"
+      ],
+      "date": "1967-06-04",
+      "status": "separated",
+      "place": "",
+      "review": "Wedding date tentative.",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "partners": [
+        "yvan",
+        "patricia"
+      ],
+      "date": "",
+      "status": "married",
+      "place": "",
+      "review": "Green note has date, unclear.",
+      "sources": [
+        "B"
+      ]
+    }
+  ]
+}
