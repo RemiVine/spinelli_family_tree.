@@ -1,6 +1,6 @@
 # Spinelli / Spinedi family archive
 
-Private working transcription of two overlapping genealogies by Erica. This is not a verified civil-register genealogy. The scans include living or possibly living people, children and personal dates. Keep the whole project private unless you have consent and have prepared a separate redacted public dataset. A public web page exposes its embedded data even if fields are hidden visually.
+Private working transcription of two overlapping genealogies by Erica Spinelli. This is not a verified civil-register genealogy. The scans include living or possibly living people, children and personal dates. Keep the whole project private unless you have consent and have prepared a separate redacted public dataset. A public web page exposes its embedded data even if fields are hidden visually.
 
 ## Open and navigate
 
